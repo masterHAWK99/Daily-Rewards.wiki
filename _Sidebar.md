@@ -1,3 +1,3 @@
 # Basic
-[Installation](https://github.com/masterHAWK99/Daily-Rewards/wiki/Installation)
-[Commands](https://github.com/masterHAWK99/Daily-Rewards/wiki/Commands)
+* [Installation](https://github.com/masterHAWK99/Daily-Rewards/wiki/Installation)
+* [Commands](https://github.com/masterHAWK99/Daily-Rewards/wiki/Commands)
