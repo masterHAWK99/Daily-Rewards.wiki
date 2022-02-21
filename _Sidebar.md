@@ -1,1 +1,2 @@
 # Basic
+[Commands](https://github.com/masterHAWK99/Daily-Rewards/wiki/Commands)
